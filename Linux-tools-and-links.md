@@ -3,3 +3,9 @@ https://windelbouwman.wordpress.com/2014/06/12/linking-two-serial-ports-with-soc
 
 `socat -d -d  /dev/ttyUSB0,raw,echo=0,crnl,b115200 /dev/ttyUSB1,raw,echo=0,crnl,b115200`
 
+
+### dd
+To create an image from a drive
+sudo dd if=/dev/sdx of=/path/to/new.iso
+Alternatively, to create a USB drive from an image
+sudo dd if=/path/to/iso of=/dev/sdx
