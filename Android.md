@@ -3,3 +3,7 @@
 > adb tcpip 5555
 
 > adb connect device_ip_address
+
+
+# Widgets
+https://github.com/WiFiChua/CustomGaugeView
