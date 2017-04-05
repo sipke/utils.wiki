@@ -7,3 +7,4 @@
 
 # Widgets
 https://github.com/WiFiChua/CustomGaugeView
+https://github.com/pkleczko/CustomGauge
