@@ -1,0 +1,1 @@
+https://linux-tips.com/t/booting-from-an-iso-image-using-qemu/136
