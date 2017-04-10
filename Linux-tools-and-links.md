@@ -13,6 +13,7 @@ sudo dd if=/path/to/iso of=/dev/sdx
 ### adduser
 useradd -m -d /PATH/TO/FOLDER USERNAME
 if you forget home dir
-
+`
 sudo mkdir USERNAME
 sudo chown USERNAME:USERNAME /home/USERNAME/
+`
