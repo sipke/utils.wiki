@@ -17,3 +17,6 @@ if you forget home dir
 sudo mkdir USERNAME
 
 sudo chown USERNAME:USERNAME /home/USERNAME/
+
+### ssh
+ssh -X to forward x11
