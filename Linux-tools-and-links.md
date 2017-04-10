@@ -9,3 +9,6 @@ To create an image from a drive
 sudo dd if=/dev/sdx of=/path/to/new.iso
 Alternatively, to create a USB drive from an image
 sudo dd if=/path/to/iso of=/dev/sdx
+
+### adduser
+useradd -m -d /PATH/TO/FOLDER USERNAME
