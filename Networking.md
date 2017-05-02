@@ -15,19 +15,22 @@ where desktop is the ip parts of the desktop nic the switch is connected to.
 
 resulting routes were
 
-Desktop (ip forwarding is enabled)
-Kernel IP routing table
-Destination     Gateway         Genmask         Flags Metric Ref    Use Iface
-....
-<vlan>.0.0      <gs728TP ip>    255.255.0.0     UG    100    0        0 eth1
-link-local      *               255.255.0.0     U     1000   0        0 eth1
-<nic>.0         *               255.255.255.0   U     100    0        0 eth1
+
+Desktop (ip forwarding is enabled)  
+
+``Kernel IP routing table``  
+``Destination     Gateway         Genmask         Flags Metric Ref    Use Iface``  
+``....``  
+``<vlan>.0.0      <gs728TP ip>    255.255.0.0     UG    100    0        0 eth1``  
+``link-local      *               255.255.0.0     U     1000   0        0 eth1``  
+``<nic>.0         *               255.255.255.0   U     100    0        0 eth1``  
 
 
-Device
-Kernel IP routing table
-Destination     Gateway         Genmask         Flags Metric Ref    Use Iface
-127.0.0.0       *               255.0.0.0       U     0      0        0 lo
-<vlan>.0.0      *               255.255.0.0     U     100    0        0 eth0
-<desktop>.0    <vlan>.0.1       255.255.255.0   UG    0      0        0 eth0
+Device  
+
+``Kernel IP routing table  ``
+``Destination     Gateway         Genmask         Flags Metric Ref    Use Iface``  
+``127.0.0.0       *               255.0.0.0       U     0      0        0 lo``  
+``<vlan>.0.0      *               255.255.0.0     U     100    0        0 eth0``  
+``<desktop>.0    <vlan>.0.1       255.255.255.0   UG    0      0        0 eth0``  
 
