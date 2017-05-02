@@ -1,0 +1,1 @@
+[VLAN routing (netgear)](https://drive.google.com/file/d/0B4PuVEYxkQ5oX0w0Yll0U1d2MlE/view)
