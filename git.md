@@ -9,6 +9,6 @@ apply patch in new repo, with new 'location'
 
 where 
 
-<n> is number of directory levels to ignore on original .patch file.
+n is number of directory levels to ignore on original .patch file.
 
-<new-git-location> is the relative git path we want to patch to.
+new-git-location is the relative git path we want to patch to.
