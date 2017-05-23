@@ -1,4 +1,4 @@
-# 'duplicate' patch to different repo and location
+### 'duplicate' patch to different repo and location
 create patch file in original repo.
 git format-patch -1 <hash> --relative
 apply patch in new repo, with new 'location'
