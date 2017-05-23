@@ -5,7 +5,7 @@ create patch file in original repo.
 
 apply patch in new repo, with new 'location'
 
-`git am -p<n> --directory <new-git-location>`
+`git am -p<n> --directory <new-git-location> <patch>`
 
 where 
 
