@@ -1,0 +1,1 @@
+http://downloads.yoctoproject.org/releases/yocto/
