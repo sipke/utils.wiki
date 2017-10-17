@@ -20,3 +20,9 @@ sudo chown USERNAME:USERNAME /home/USERNAME/
 
 ### ssh
 ssh -X to forward x11
+
+### mount
+#### listing mounted drives
+cat /proc/mounts
+
+cat /etc/mtab
