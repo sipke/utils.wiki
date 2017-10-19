@@ -26,3 +26,6 @@ ssh -X to forward x11
 cat /proc/mounts
 
 cat /etc/mtab
+
+### Create bootable image
+#### syslinux [http://www.syslinux.org/wiki/index.php?title=Install]
