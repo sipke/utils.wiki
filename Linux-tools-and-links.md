@@ -28,4 +28,4 @@ cat /proc/mounts
 cat /etc/mtab
 
 ### Create bootable image
-#### syslinux [http://www.syslinux.org/wiki/index.php?title=Install]
+#### [syslinux](http://www.syslinux.org/wiki/index.php?title=Install) 
