@@ -30,6 +30,8 @@ cat /etc/mtab
 ### binary and hex file
 xxd <file>
 vbindiff
+#### extracting parts of binary file
+dd [skip=<tostart>] [count=<bytes>] if=input.bin of=output.bin bs=1
 
 ### Create bootable image
 #### [syslinux](http://www.syslinux.org/wiki/index.php?title=Install) 
