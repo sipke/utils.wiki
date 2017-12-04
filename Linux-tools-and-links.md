@@ -27,9 +27,11 @@ cat /proc/mounts
 
 cat /etc/mtab
 
-### binary and hex file
+### binary and hex file tools
 xxd <file>
+
 vbindiff
+
 #### extracting parts of binary file
 dd [skip=<tostart>] [count=<bytes>] if=input.bin of=output.bin bs=1
 
