@@ -27,5 +27,9 @@ cat /proc/mounts
 
 cat /etc/mtab
 
+### binary and hex file
+xxd <file>
+vbindiff
+
 ### Create bootable image
 #### [syslinux](http://www.syslinux.org/wiki/index.php?title=Install) 
