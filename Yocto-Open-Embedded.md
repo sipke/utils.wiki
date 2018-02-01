@@ -1,6 +1,7 @@
 http://downloads.yoctoproject.org/releases/yocto/
 
 ## Build Info
+To include /etc/build in your image, modify local.conf or layer.conf with
 
 INHERIT += "image-buildinfo"
 
