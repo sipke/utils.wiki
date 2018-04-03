@@ -37,3 +37,6 @@ dd [skip=<tostart>] [count=<bytes>] if=input.bin of=output.bin bs=1
 
 ### Create bootable image
 #### [syslinux](http://www.syslinux.org/wiki/index.php?title=Install) 
+
+### Connect to stfp server on target device (assumes openssh-sftp-server is installed on target)
+sshfs root@<target-hostname-or-ip>:/home/root /home/user/mnt/ -o nonempty
