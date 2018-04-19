@@ -38,9 +38,18 @@ To ensure the wic is built along with your image, ensure to set WKS_FILE_ in you
 
   WKS_FILE = "mywic.wks.in"
 
-Additionally as we want a cpio.gz we need to add the following to our image recipe.::
+Additionally as we want a cpio.gz we need to add the following to our image recipe (or a bbappend file).::
 
   IMAGE_FSTYPES += "cpio.gz"
+
+Steps
+-----
+
+bitbake core-image-minimal
+sudo bmaptool copy tmp/deploy/images/mymachine/core-image-mymachine.wic /dev/sdb
+mkdir mnt
+sudo mount /dev/sdb1 mnt
+sudo cp tmp/deploy/images/mymachine/core-image-minimal-mymachine.cpio.gz mnt
 
 Boot log
 --------
