@@ -36,7 +36,11 @@ To ensure the wic is built along with your image, ensure to set WKS_FILE_ in you
 
 .. _WKS_FILE: https://www.yoctoproject.org/docs/2.4/mega-manual/mega-manual.html#var-WKS_FILE
 
-WKS_FILE = "mywic.wks.in"
+  WKS_FILE = "mywic.wks.in"
+
+Additionally as we want a cpio.gz we need to add the following to our image recipe.::
+
+  IMAGE_FSTYPES += "cpio.gz"
 
 Boot log
 --------
