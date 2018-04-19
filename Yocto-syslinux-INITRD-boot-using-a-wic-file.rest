@@ -1,6 +1,6 @@
 The Aim
 ===============
-Run a small footprint file system and boot it from syslinux as an INITRD.
+Run a small footprint file system and boot it from syslinux as (or mimicing) an INITRD.
 
 Solution
 ===============
