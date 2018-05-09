@@ -25,4 +25,5 @@ find `pwd` -maxdepth 1 -type d -exec git --git-dir {}/.git rev-parse HEAD \;
 send-email
 ----
 git send-email --to=openembedded-devel@lists.openembedded.org --confirm=always --subject-prefix="oe] [meta-python][PATCH" HEAD~1
+
 git send-email --to=openembedded-devel@lists.openembedded.org --confirm=always --subject-prefix="oe] [meta-python][PATCH" HEAD~1 -1
