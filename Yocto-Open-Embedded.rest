@@ -1,6 +1,9 @@
+Releases download
+-----------------
 http://downloads.yoctoproject.org/releases/yocto/
 
-## Build Info
+Build Info
+-------------
 To include /etc/build in your image, modify local.conf or layer.conf with
 
 INHERIT += "image-buildinfo"
@@ -9,3 +12,6 @@ MAGE_BUILDINFO_VARS = "DISTRO DISTRO_VERSION MACHINE IMAGE_NAME USER".
 
 https://mender.io/blog/build-info-yocto-2
 
+Nice links
+----------
+http://events17.linuxfoundation.org/sites/events/files/slides/ELC%202016%20-%20Designing%20a%20distro%20from%20scratch%20using%20OpenEmbedded.pdf
