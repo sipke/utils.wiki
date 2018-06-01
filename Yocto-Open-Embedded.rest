@@ -18,8 +18,20 @@ http://events17.linuxfoundation.org/sites/events/files/slides/ELC%202016%20-%20D
 
 Examples
 ========
+vardepsexclude
+--------------
 An example of vardepsexclude is in poky/meta/recipes-core/os-release/os-release.bb, where the BUILD_ID defaults to DATETIME variable. If that was not included as a vardepsexclude there would be parse errors.
-VERSION_ID = "${DISTRO_VERSION}"
-PRETTY_NAME = "${DISTRO_NAME} ${VERSION}"
-BUILD_ID ?= "${DATETIME}"
-BUILD_ID[vardepsexclude] = "DATETIME"
+
+::
+
+  VERSION_ID = "${DISTRO_VERSION}"
+  PRETTY_NAME = "${DISTRO_NAME} ${VERSION}"
+  BUILD_ID ?= "${DATETIME}"
+  BUILD_ID[vardepsexclude] = "DATETIME"
+
+Versioning your distro/image
+----------------------------
+poky/meta/recipes-core/os-release/os-release.bb
+
+Produces the /etc/os-release file based on some conf/distro/<your-distro>.bb variables.
+
