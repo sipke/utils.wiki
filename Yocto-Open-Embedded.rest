@@ -15,3 +15,11 @@ https://mender.io/blog/build-info-yocto-2
 Nice links
 ----------
 http://events17.linuxfoundation.org/sites/events/files/slides/ELC%202016%20-%20Designing%20a%20distro%20from%20scratch%20using%20OpenEmbedded.pdf
+
+Examples
+========
+An example of vardepsexclude is in poky/meta/recipes-core/os-release/os-release.bb, where the BUILD_ID defaults to DATETIME variable. If that was not included as a vardepsexclude there would be parse errors.
+VERSION_ID = "${DISTRO_VERSION}"
+PRETTY_NAME = "${DISTRO_NAME} ${VERSION}"
+BUILD_ID ?= "${DATETIME}"
+BUILD_ID[vardepsexclude] = "DATETIME"
