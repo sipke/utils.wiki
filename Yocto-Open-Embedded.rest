@@ -16,6 +16,8 @@ Nice links
 ----------
 http://events17.linuxfoundation.org/sites/events/files/slides/ELC%202016%20-%20Designing%20a%20distro%20from%20scratch%20using%20OpenEmbedded.pdf
 
+https://www.yoctoproject.org/docs/what-i-wish-id-known/
+
 Examples
 ========
 vardepsexclude
