@@ -1,8 +1,11 @@
+Adb
+===
+Adb via `wifi
+<https://developer.android.com/studio/command-line/adb.html#wireless>`_.
 
-[Adb via wifi](https://developer.android.com/studio/command-line/adb.html#wireless)
-> adb tcpip 5555
+  adb tcpip 5555
 
-> adb connect device_ip_address
+  adb connect device_ip_address
 
 
 Widgets
