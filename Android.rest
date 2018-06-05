@@ -16,6 +16,9 @@ https://github.com/pkleczko/CustomGauge
 Data Binding
 =============
 https://medium.com/@fabioCollini/android-data-binding-f9f9d3afc761
+
 https://stfalcon.com/en/blog/post/faster-android-apps-with-databinding
+
 https://developer.android.com/topic/libraries/data-binding/
+
 https://github.com/stfalcon-studio/DataBindingExample
