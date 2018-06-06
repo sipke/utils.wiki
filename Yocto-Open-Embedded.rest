@@ -37,3 +37,24 @@ poky/meta/recipes-core/os-release/os-release.bb
 
 Produces the /etc/os-release file based on some conf/distro/<your-distro>.bb variables.
 
+Example tmp disk usage
+----------------------
+Openembedded builds a lot of things, you'll need decent disk space. 
+Here's an example of a typical build tmp directory.
+::
+
+  du -h -d1 tmp/
+  844K	tmp/log
+  87M	tmp/stamps
+  4.0K	tmp/hosttools
+  29M	tmp/cache
+  16K	tmp/sysroots
+  19M	tmp/buildstats
+  17M	tmp/sstate-control
+  9.6G	tmp/deploy
+  1.6G	tmp/work-shared
+  38G	tmp/work
+  23M	tmp/sysroots-components
+  8.0M	tmp/pkgdata
+  60M	tmp/sysroots-uninative
+  49G	tmp/
