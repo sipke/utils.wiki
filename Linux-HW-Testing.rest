@@ -7,12 +7,24 @@ Provides a sensors app which if your system is configured correctly will find an
 Utilises /sys/class/hwmon to parse and find your sensors.
 
 Yocto lmsensors recipe: http://git.openembedded.org/meta-openembedded/tree/meta-oe/recipes-bsp/lm_sensors?h=sumo
-packages to include (sensors-libsensors, sensors-sensord, 
+Open embedded packages to include: lmsensors-sensors, lmsensors-sensord 
 
 Also provides a daemon that can be configured to monitor your device so you can watch things over time.
 
 Man pages give reasonable details on sensors and associated apps.
 https://www.systutorials.com/docs/linux/man/5-sensors.conf/
+
+sensors configuration
+---------------------
+For sensors (or libsensors actually) to know about your device's sensors, add a config file
+/etc/sensors.d/mydevice-config.conf
+containing a few lines for your i2c bus details and then a bunch of lines for each chip. There you can use ignore tempX or label tempX "temp_internal" to give nice labels to your sensors.
+
+::
+
+  bus "i2c-0" "SMBus PIIX4 adapter port 0 at 0b00"
+  bus "i2c-1" "SMBus PIIX4 adapter port 1 at 0b00"
+
 
 sensord 'logging' daemon.
 ========================
