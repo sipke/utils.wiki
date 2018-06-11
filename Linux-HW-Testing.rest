@@ -22,9 +22,9 @@ containing a few lines for your i2c bus details and then a bunch of lines for ea
 
 ::
 
-  bus "i2c-0" "SMBus PIIX4 adapter port 0 at 0b00"
-  bus "i2c-1" "SMBus PIIX4 adapter port 1 at 0b00"
+  bus "i2c-0" "SMBus PIIX4 adapter at e800"
 
+The man pages say you can use * for the chip names, but not entirely sure that is true as haven't managed to make that work.
 
 sensord 'logging' daemon.
 ========================
