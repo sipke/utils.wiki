@@ -7,6 +7,7 @@ Provides a sensors app which if your system is configured correctly will find an
 Utilises /sys/class/hwmon to parse and find your sensors.
 
 Yocto lmsensors recipe: http://git.openembedded.org/meta-openembedded/tree/meta-oe/recipes-bsp/lm_sensors?h=sumo
+packages to include (sensors-libsensors, sensors-sensord, 
 
 Also provides a daemon that can be configured to monitor your device so you can watch things over time.
 
@@ -25,18 +26,22 @@ Start the daemon
   # sysvinit systems: 
   /etc/init.d/sensord start
 
-Let it run for a period, and run the following to create the sensord cgi file.
+Let it run for a period, and run the following (on your target) to create the sensord cgi file.
 ::
  
   sensord --load-average   --rrd-file /var/lib/sensord.rrd   --rrd-cgi /var/www/sensord > sensord.cgi
 
-Assuming you don't have rrd-cgi on your target, copy the database off your target system to your desktop into
+The sensord.cgi file will contain html and a bunch of <RRD::GRAPH targets, which is the magic needed for generating the images using rrdcgi in the step below.
+
+Assuming you don't have rrdcgi on your target, copy the database off your target system to your desktop into
 /var/lib/ (you can probably copy it elsewhere, but the above cgi will assume its at /var/lib)
 
 On your desktop (or on target if you have rrd-cgi and a web browser on it), run the following.
 
 ::
 
+  ~$ sudo apt-get install rrdtool
+  ~$ cd /var/www/sensord
   /var/www/sensord$ sudo rrdcgi -f sensord.cgi
 
 This will create the image files for you to serve.
