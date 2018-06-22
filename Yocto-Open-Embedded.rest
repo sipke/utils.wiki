@@ -58,3 +58,13 @@ Here's an example of a typical build tmp directory.
   8.0M	tmp/pkgdata
   60M	tmp/sysroots-uninative
   49G	tmp/
+
+Creating multiple packages using FILES_
+---------------------------------------
+
+A recipe can (and usually does) produce more than one package. The system isn't completely stupid so for example all the headers will automatically go into -dev package and all documentation goes into -doc, but often the recipe writer needs to make a decision on which package a specific file belongs to. This is done with the FILES_<packagename> += "/path/to/file" format.
+
+The default values for FILES_* can be found in meta/conf/bitbake.conf but note that classes your recipe inherits may also modify the values: check the final values with bitbake -e <recipe>|grep ^FILES_
+
+Courtesy of https://stackoverflow.com/questions/46071039/an-example-of-using-files-pn
+
