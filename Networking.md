@@ -34,3 +34,8 @@ Device
 ``<vlan>.0.0      *               255.255.0.0     U     100    0        0 eth0``  
 ``<desktop>.0    <vlan>.0.1       255.255.255.0   UG    0      0        0 eth0``  
 
+Pinging a loopbacked set of NICs
+
+You need to test the ethernet hardware without a switch. Loop two nics and use ping6
+ping6 -f -q -c 500 -w 2 -L -r ff02::1%eth1
+Adjust count and wait parameters as needed.
