@@ -36,3 +36,6 @@ Set up
 Edit config/autobuilder.conf and add publish sstate, so they can be re-used for developer/local builds.
 PUBLISH_SSTATE = True
 
+Documentation
+-------------
+http://git.yoctoproject.org/cgit/cgit.cgi/yocto-autobuilder/plain/docs/YoctoAutobuilderDevelopersDocument.html
