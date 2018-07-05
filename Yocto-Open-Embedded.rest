@@ -18,6 +18,8 @@ http://events17.linuxfoundation.org/sites/events/files/slides/ELC%202016%20-%20D
 
 https://www.yoctoproject.org/docs/what-i-wish-id-known/
 
+http://linuxgizmos.com/the-best-way-to-build-with-yocto-project-and-bitbake/
+
 Examples
 ========
 vardepsexclude
