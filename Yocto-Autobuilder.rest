@@ -30,3 +30,9 @@ has pretty much all the default settings for paths etc.
 you'll note there is /tmp/yocto-autobuilder
 
 symlink it to somewhere you would prefer and you can avoid modifying all the other settings pointing to that directory, including you're download directory.
+
+Set up 
+------
+Edit config/autobuilder.conf and add publish sstate, so they can be re-used for developer/local builds.
+PUBLISH_SSTATE = True
+
