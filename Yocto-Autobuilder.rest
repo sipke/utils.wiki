@@ -36,6 +36,39 @@ Set up
 Edit config/autobuilder.conf and add publish sstate, so they can be re-used for developer/local builds.
 PUBLISH_SSTATE = True
 
+meta-openembedded build
+-----------------------
+Because meta-openembedded is a git repo with multiple layers, but the root is not a layer, you will need to set autoinclude to False for the bblayers to be setup correctly, and add additional layers.
+
+ ::
+
+ [nightly-mine]
+ builders: 'example-worker'
+ repos: [{'poky':
+            {'repourl':'/media/data1/www/git.yoctoproject.org/poky',
+             'layerversion':{'core':'meta', 'yoctobsp':'meta-yocto-bsp', 'yocto':'meta-yocto', 'poky':'meta-
+ poky'},
+             'branch':'rocko'}},
+        {'meta-openembedded':
+            {'repourl':'/media/data1/www/git.openembedded.org/meta-openembedded',
+             'branch':'rocko',
+             'autoinclude':False}}]
+steps: [{'SetDest':{}},
+        {'CheckOutLayers': {}},
+        {'RunPreamble': {}},
+        {'CreateAutoConf': {'machine': 'qemuarm',
+                            'distro': 'poky',
+                            'buildhistory' : False}},
+        {'CreateBBLayersConf': {'buildprovider' : 'yocto',
+          'layerdirs': ['meta-openembedded/meta-oe',
+                  'meta-openembedded/meta-python',
+                  'meta-openembedded/meta-networking',
+                  'meta-openembedded/meta-perl'] }},
+        {'BuildImages': {'images': 'core-image-minimal, core-image-sato'}},
+        ]
+scheduler: [{'day':{'hour':18, 'minute':00}}, {'night':{'hour':23, 'minute':59}}]
+
+
 Documentation
 -------------
 http://git.yoctoproject.org/cgit/cgit.cgi/yocto-autobuilder/plain/docs/YoctoAutobuilderDevelopersDocument.html
