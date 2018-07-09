@@ -40,7 +40,7 @@ meta-openembedded build
 -----------------------
 Because meta-openembedded is a git repo with multiple layers, but the root is not a layer, you will need to set autoinclude to False for the bblayers to be setup correctly, and add additional layers.
 
- ::
+::
 
  [nightly-mine]
  builders: 'example-worker'
@@ -53,7 +53,7 @@ Because meta-openembedded is a git repo with multiple layers, but the root is no
             {'repourl':'/media/data1/www/git.openembedded.org/meta-openembedded',
              'branch':'rocko',
              'autoinclude':False}}]
-steps: [{'SetDest':{}},
+ steps: [{'SetDest':{}},
         {'CheckOutLayers': {}},
         {'RunPreamble': {}},
         {'CreateAutoConf': {'machine': 'qemuarm',
@@ -66,7 +66,7 @@ steps: [{'SetDest':{}},
                   'meta-openembedded/meta-perl'] }},
         {'BuildImages': {'images': 'core-image-minimal, core-image-sato'}},
         ]
-scheduler: [{'day':{'hour':18, 'minute':00}}, {'night':{'hour':23, 'minute':59}}]
+ scheduler: [{'day':{'hour':18, 'minute':00}}, {'night':{'hour':23, 'minute':59}}]
 
 
 Documentation
