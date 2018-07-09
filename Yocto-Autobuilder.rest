@@ -64,7 +64,7 @@ Because meta-openembedded is a git repo with multiple layers, but the root is no
                   'meta-openembedded/meta-python',
                   'meta-openembedded/meta-networking',
                   'meta-openembedded/meta-perl'] }},
-        {'BuildImages': {'images': 'core-image-minimal, core-image-sato'}},
+        {'BuildImages': {'images': 'core-image-minimal core-image-sato'}},
         ]
  scheduler: [{'day':{'hour':18, 'minute':00}}, {'night':{'hour':23, 'minute':59}}]
 
