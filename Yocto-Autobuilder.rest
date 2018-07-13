@@ -72,3 +72,16 @@ Because meta-openembedded is a git repo with multiple layers, but the root is no
 Documentation
 -------------
 http://git.yoctoproject.org/cgit/cgit.cgi/yocto-autobuilder/plain/docs/YoctoAutobuilderDevelopersDocument.html
+
+Gotchas
+-------
+If you're setting up and you get a failed start, check yocto-controller/twistd.log 
+If you get a config parsing error on NoneType as below, you can fix it by exporting as follows. 
+
+ ::
+
+ export YOCTO_AB_CONFIG=<yourpath>/buildset-config/yoctoAB.conf
+
+Its effectively a result possibly a small error in
+...lib/python2.7/site-packages/autobuilder/Autobuilder.py
+where in __init__ the cfile value is not correctly populated.
