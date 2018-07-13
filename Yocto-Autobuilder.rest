@@ -80,7 +80,6 @@ If you get a config parsing error on NoneType as below,
 
  ::
 
- 	  File "/media/data1/repositories/yocto-autobuilder/lib/python2.7/site-packages/autobuilder/Autobuilder.py", line 171, in parseConfig
 	    self.configdir=os.path.dirname(self.cfile)
 	  File "/usr/lib/python2.7/posixpath.py", line 122, in dirname
 	    i = p.rfind('/') + 1
