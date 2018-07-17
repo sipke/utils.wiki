@@ -73,6 +73,7 @@ Documentation
 -------------
 http://git.yoctoproject.org/cgit/cgit.cgi/yocto-autobuilder/plain/docs/YoctoAutobuilderDevelopersDocument.html
 https://github.com/rossburton/yocto-autobuilder
+https://www.reliableembeddedsystems.com/pdfs/yocto-for-mere-m0rtals-qemux86.pdf
 
 Gotchas
 -------
