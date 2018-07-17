@@ -72,6 +72,7 @@ Because meta-openembedded is a git repo with multiple layers, but the root is no
 Documentation
 -------------
 http://git.yoctoproject.org/cgit/cgit.cgi/yocto-autobuilder/plain/docs/YoctoAutobuilderDevelopersDocument.html
+https://github.com/rossburton/yocto-autobuilder
 
 Gotchas
 -------
