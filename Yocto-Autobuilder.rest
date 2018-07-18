@@ -108,15 +108,26 @@ You've added the publish artefacts step in your build-set configuration but it s
 
  Skipping Step.
  
-Likely the PUBLISH_BUILDS environment variable is not True.
+Likely the PUBLISH_BUILDS environment variable is not True or deploy comes to False.
 See lib/python2.7/site-packages/autobuilder/buildsteps/PublishArtifacts.py
 
  :: 
 
   53         deploy = self.getProperty("custom_deploy_artifacts", "False")
   54         if str(os.environ.get('PUBLISH_BUILDS')) == "True" \
+  55            and deploy == "True":
+
   ...
   279         else:
   280             self.command = "echo 'Skipping Step.'"
 
+Ensure you have a property (props in config) for custom_deploy_artifacts.
+
+ ::
+
+  props: [{'custom_deploy_artifacts':{'prop_type':'ChoiceStringParameter',
+                       'choices': ['False', 'True'],
+                       'name': 'custom_deploy_artifacts',
+                       'default': 'True',
+                       'label':'<h3> Deploy artifacts, or not? </h3>'}}]
 
