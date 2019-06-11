@@ -9,8 +9,8 @@ Suggested option in lfs_utils.h is to write your own config file and use -DLFS_C
 
 If your compiler and associated system files does not have inttypes.h (see for example https://github.com/openbsd/src/blob/master/include/inttypes.h) you will need to add one or just define the following few which are needed by the debug macros.
 
-`#define	PRIi16			"i"		/* int16_t */
-#define	PRIi32			"i"		/* int32_t */`
+`#define	PRIi16			"i"		/* int16_t */`
+`#define	PRIi32			"i"		/* int32_t */`
 
 If your system does not have printf, you can take the easy option at least initially and disable them using compiler defines (see lfs_util.h).
 LFS_NO_DEBUG, LFS_NO_WARN, LFS_NO_ERROR, LFS_NO_ASSERT
