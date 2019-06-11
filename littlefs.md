@@ -41,7 +41,7 @@ Then in your lfs_config.h
 With all compilation/build in place, next the HW write to flash needs to be implemented for your device.
 In lfs.h you will see the following members of the lfs_config structure.
 (in Github: https://github.com/ARMmbed/littlefs/blob/5ee20e8d774adf0bb538269870b3552fdfc0e046/lfs.h#L95-L114)
->     // Read a region in a block. Negative error codes are propogated
+    // Read a region in a block. Negative error codes are propogated
     // to the user.
     int (*read)(const struct lfs_config *c, lfs_block_t block,
             lfs_off_t off, void *buffer, lfs_size_t size);
