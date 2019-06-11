@@ -64,5 +64,5 @@ In lfs.h you will see the following members of the lfs_config structure.
     // are propogated to the user.
     int (*sync)(const struct lfs_config *c);
 
-
+Which corresponds to the lfs_config in the example: https://github.com/ARMmbed/littlefs#example
 
