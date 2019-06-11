@@ -22,3 +22,5 @@ LFS_NO_MALLOC, LFS_NO_ASSERT
 The first ensuring that memory allocation is not used, and the second if you do not want assert functionality.
 
 If you want assert, then you will also need uintptr_t which is an optional C99 type, so may not exist in your system. Again you will need to typedef this yourself to the appropriate 'pointer size' for your system.
+
+If you do provide your own lfs_config.h file, LFS_CONFIG will not be defined, so the lfs_crc function will not be built either. This means you need to create your own, or copy the implementation to a file which is going to build this into your image.
