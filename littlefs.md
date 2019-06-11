@@ -24,3 +24,11 @@ The first ensuring that memory allocation is not used, and the second if you do 
 If you want assert, then you will also need uintptr_t which is an optional C99 type, so may not exist in your system. Again you will need to typedef this yourself to the appropriate 'pointer size' for your system.
 
 If you do provide your own lfs_config.h file, LFS_CONFIG will not be defined, so the lfs_crc function will not be built either. This means you need to create your own, or copy the implementation to a file which is going to build this into your image.
+
+lfs.c has a number of inline functions which can use builtin gcc functions, or if your compiler does not have these, you need to define LFS_NO_INTRINSICS to ensure a local version of the same function is used.
+If you get 
+`littlefs/lfs.c:2921: undefined reference to `___clzhi2'`
+or
+`littlefs/lfs.c:2923: undefined reference to `___popcounthi2'`
+Then in your lfs_config.h 
+`#define LFS_NO_INTRINSICS`
