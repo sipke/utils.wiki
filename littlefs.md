@@ -27,8 +27,13 @@ If you do provide your own lfs_config.h file, LFS_CONFIG will not be defined, so
 
 lfs.c has a number of inline functions which can use builtin gcc functions, or if your compiler does not have these, you need to define LFS_NO_INTRINSICS to ensure a local version of the same function is used.
 If you get 
+
 `littlefs/lfs.c:2921: undefined reference to `___clzhi2'`
+
 or
+
 `littlefs/lfs.c:2923: undefined reference to `___popcounthi2'`
+
 Then in your lfs_config.h 
+
 `#define LFS_NO_INTRINSICS`
