@@ -66,3 +66,31 @@ In lfs.h you will see the following members of the lfs_config structure.
 
 Which corresponds to the lfs_config in the example: https://github.com/ARMmbed/littlefs#example
 
+When configuring the lsf_config for your flash part, things to note are
+If not using malloc, then you must provide a static buffer for read_buffer, prog_buffer, lookahead_buffer.
+Also as commented in the lsf_config structure definition read_buffer and prog_buffer must be of cache size, and this must be a multiple of read and program sizes.
+
+> #define BASE_SIZE 16
+static uint8_t readbuf[BASE_SIZE];
+static uint8_t progbuf[BASE_SIZE];
+static uint8_t lookbuf[BASE_SIZE];
+
+// configuration of the filesystem is provided by this struct
+const struct lfs_config cfg = {
+    // block device operations
+    .read  = my_read,
+    .prog  = my_program,
+    .erase = my_erase,
+    .sync  = my_sync,
+
+    // block device configuration
+    .read_size = sizeof(readbuf),
+    .prog_size = sizeof(progbuf),
+    .block_size = 4096,
+    .block_count = 128,
+    .cache_size = CACHE_SIZE,
+    .lookahead_size = sizeof(lookaheadbuf),
+    .read_buffer = readbuf,
+    .prog_buffer = progbuf,
+    .lookahead_buffer = lookaheadbuffer,
+};
