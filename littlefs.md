@@ -96,3 +96,4 @@ Also as commented in the lsf_config structure definition read_buffer and prog_bu
  };
 
 Note that the lookahead buffer needs to be byte alligned, and it is asserted for (if you have assert enabled) in the lfs_init function.
+https://stackoverflow.com/questions/1468513/attribute-aligned-not-working-with-static-variables
