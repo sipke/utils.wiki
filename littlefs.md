@@ -71,12 +71,12 @@ If not using malloc, then you must provide a static buffer for read_buffer, prog
 Also as commented in the lsf_config structure definition read_buffer and prog_buffer must be of cache size, and this must be a multiple of read and program sizes.
 
 > #define BASE_SIZE 16
-static uint8_t readbuf[BASE_SIZE];
-static uint8_t progbuf[BASE_SIZE];
-static uint8_t lookbuf[BASE_SIZE];
-
-// configuration of the filesystem is provided by this struct
-const struct lfs_config cfg = {
+ static uint8_t readbuf[BASE_SIZE];
+ static uint8_t progbuf[BASE_SIZE];
+ static uint8_t lookbuf[BASE_SIZE];
+ 
+ // configuration of the filesystem is provided by this struct
+ const struct lfs_config cfg = {
     // block device operations
     .read  = my_read,
     .prog  = my_program,
@@ -93,4 +93,6 @@ const struct lfs_config cfg = {
     .read_buffer = readbuf,
     .prog_buffer = progbuf,
     .lookahead_buffer = lookaheadbuffer,
-};
+ };
+
+Note that the lookahead buffer needs to be byte alligned, and it is asserted for (if you have assert enabled) in the lfs_init function.
