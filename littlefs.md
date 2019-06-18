@@ -99,3 +99,10 @@ Note that the lookahead buffer needs to be byte alligned, and it is asserted for
 https://stackoverflow.com/questions/1468513/attribute-aligned-not-working-with-static-variables
 
 lsf_config.sync: https://github.com/ARMmbed/littlefs/issues/35
+
+# Gotchas
+Once you have decided on a maximum for maximums for attributes like name_max, you will not be able to change them and expect the 'mount' to work, as you will get an error
+`lfs:error:3401: Unsupported name_max (255 > 64)`
+
+
+
