@@ -98,7 +98,11 @@ Also as commented in the lsf_config structure definition read_buffer and prog_bu
 Note that the lookahead buffer needs to be byte alligned, and it is asserted for (if you have assert enabled) in the lfs_init function.
 https://stackoverflow.com/questions/1468513/attribute-aligned-not-working-with-static-variables
 
-lsf_config.sync: https://github.com/ARMmbed/littlefs/issues/35
+what is lsf_config.sync: https://github.com/ARMmbed/littlefs/issues/35
+
+file reported as directory: https://github.com/ARMmbed/littlefs/issues/178
+
+static memory systems (no malloc) must used lsf_file_opencfg(...) function and pass in file.cfg with a pointer to a file specific cache buffer.
 
 # Gotchas
 Once you have decided on a maximum for maximums for attributes like name_max, you will not be able to change them and expect the 'mount' to work, as you will get an error
