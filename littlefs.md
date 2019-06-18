@@ -102,7 +102,12 @@ what is lsf_config.sync: https://github.com/ARMmbed/littlefs/issues/35
 
 file reported as directory: https://github.com/ARMmbed/littlefs/issues/178
 
-static memory systems (no malloc) must used lsf_file_opencfg(...) function and pass in file.cfg with a pointer to a file specific cache buffer.
+static memory systems (no malloc) must used lsf_file_opencfg(...) function and pass in file.cfg with a pointer to a file specific cache buffer. Not entirely clear if the buffer needs to be 64bit alligned, as per look ahead buffer, but would not hurt to do.
+
+> 
+ struct lfs_file_config myfileconfig
+ myfileconfig.buffer = myFileBuffer;
+ int err = lfs_file_opencfg(&lfs, &file, "boot_count", LFS_O_RDWR | LFS_O_CREAT, &myfileconfig);
 
 # Gotchas
 Once you have decided on a maximum for maximums for attributes like name_max, you will not be able to change them and expect the 'mount' to work, as you will get an error
