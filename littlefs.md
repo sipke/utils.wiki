@@ -95,14 +95,14 @@ Also as commented in the lsf_config structure definition read_buffer and prog_bu
     .lookahead_buffer = lookaheadbuffer,
  };
 
-Note that the lookahead buffer needs to be byte alligned, and it is asserted for (if you have assert enabled) in the lfs_init function.
+Note that the lookahead buffer needs to be byte aligned, and it is asserted for (if you have assert enabled) in the lfs_init function.
 https://stackoverflow.com/questions/1468513/attribute-aligned-not-working-with-static-variables
 
 what is lsf_config.sync: https://github.com/ARMmbed/littlefs/issues/35
 
 file reported as directory: https://github.com/ARMmbed/littlefs/issues/178
 
-static memory systems (no malloc) must used lsf_file_opencfg(...) function and pass in file.cfg with a pointer to a file specific cache buffer. Not entirely clear if the buffer needs to be 64bit alligned, as per look ahead buffer, but would not hurt to do.
+static memory systems (no malloc) must used lsf_file_opencfg(...) function and pass in file.cfg with a pointer to a file specific cache buffer. Not entirely clear if the buffer needs to be 64bit aligned, as per look ahead buffer, but would not hurt to do.
 
 > 
  struct lfs_file_config myfileconfig
