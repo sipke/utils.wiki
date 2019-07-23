@@ -1,3 +1,6 @@
+Copied from https://help.github.com/en/articles/working-with-ssh-key-passphrases#auto-launching-ssh-agent-on-msysgit
+in case that page goes away.
+
 # Create a key pair.
 `ssh-keygen -t rsa -b 4096 -C "your_email@yourhost.com"`
 
