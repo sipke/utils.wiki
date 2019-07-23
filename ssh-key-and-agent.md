@@ -2,7 +2,7 @@
 `ssh-keygen -t rsa -b 4096 -C "your_email@yourhost.com"`
 
 # Create or add to ~/.profile file
-`
+``` 
 env=~/.ssh/agent.env
 
 agent_load_env () { test -f "$env" && . "$env" >| /dev/null ; }
@@ -24,11 +24,11 @@ elif [ "$SSH_AUTH_SOCK" ] && [ $agent_run_state = 1 ]; then
 fi
 
 unset env
-`
+```
 
 # Example agent.env file as referenced in .profile script.
-`
+```
 SSH_AUTH_SOCK=/tmp/ssh-01fkZexxDP09/agent.3440; export SSH_AUTH_SOCK;
 SSH_AGENT_PID=7496; export SSH_AGENT_PID;
 echo Agent pid 7496;
-`
+```
