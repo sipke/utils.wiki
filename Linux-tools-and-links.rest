@@ -54,3 +54,7 @@ sshfs root@<target-hostname-or-ip>:/home/root /home/user/mnt/ -o nonempty
 Serial 
 ----
 Set board rate: stty -F /dev/ttyX0 567890
+
+Links
+----
+Permissions: http://linuxcommand.org/lc3_lts0090.php
