@@ -16,17 +16,16 @@
 Add the following in your python script to catch a Ctrl-C signal and allow it to be run as an application.
 
 
-``
-#!/usr/bin/env python3
 
-#... your code
+`#!/usr/bin/env python3`
 
-def signal_handler(signum, frame):
-    sys.exit(-1)
+`#... your code`
+
+`def signal_handler(signum, frame):`
+    `sys.exit(-1)`
 
 
-if __name__ == "__main__":
-    import signal
-    signal.signal(signal.SIGINT, signal_handler)
-    #... call your code here
-``
+`if __name__ == "__main__":`
+    `import signal`
+    `signal.signal(signal.SIGINT, signal_handler)`
+    `#... call your code here`
