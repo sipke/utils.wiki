@@ -55,9 +55,10 @@ Serial
 ----
 Set board rate: stty -F /dev/ttyX0 567890
 
-Tee and logging stdout to dated file
+Tee and logging stdout and stderr to dated file
 ----
-yourcommand and arguments | tee $(date +%F-%H%M%S-)YourName.log
+yourcommand and arguments |& tee $(date +%F-%H%M%S-)YourName.log
+the ampersand after pipe (|&) ensures stderr also goes to tee.
 
 Links
 ----
