@@ -55,6 +55,10 @@ Serial
 ----
 Set board rate: stty -F /dev/ttyX0 567890
 
+Tee and logging stdout to dated file
+----
+yourcommand and arguments | tee $(date +%F-%H%M%S-)YourName.log
+
 Links
 ----
 Permissions: http://linuxcommand.org/lc3_lts0090.php
