@@ -34,3 +34,14 @@ sudo apt-get install mesa-common-dev
 
 sudo apt-get install qtmultimedia5-dev libqt5multimediawidgets5 libqt5multimedia5-plugins libqt5multimedia5
 
+## Linux failed to load
+
+Could not load the Qt platform plugin "xcb" in "" even though it was found
+To find out what is missing, do an export of debug as below.
+
+$ export QT_DEBUG_PLUGINS=1
+
+Rerun your application and check what is missing.
+Then google for it and see what package is needed.
+
+
