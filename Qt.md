@@ -42,6 +42,14 @@ To find out what is missing, do an export of debug as below.
 $ export QT_DEBUG_PLUGINS=1
 
 Rerun your application and check what is missing.
-Then google for it and see what package is needed.
+e.g.
+Cannot load library /home/user/.local/lib/python3.6/site-packages/PySide2/Qt/plugins/platforms/libqxcb.so: (libxcb-xinerama.so.0: cannot open shared object file: No such file or directory)
+QLibraryPrivate::loadPlugin failed on "/home/user/.local/lib/python3.6/site-packages/PySide2/Qt/plugins/platforms/libqxcb.so" : "Cannot load library /home/user/.local/lib/python3.6/site-packages/PySide2/Qt/plugins/platforms/libqxcb.so: (libxcb-xinerama.so.0: cannot open shared object file: No such file or directory)"
+
+The use ldd to check what is missing.
+
+$ ldd /home/<fullpath>/libqxcb.so 
+also confirms this.
+libxcb-xinerama.so.0 => not found
 
 
