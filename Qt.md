@@ -52,4 +52,7 @@ $ ldd /home/<fullpath>/libqxcb.so
 also confirms this.
 libxcb-xinerama.so.0 => not found
 
+So install it
+
+$ sudo apt-get install libxcb-xinerama0
 
