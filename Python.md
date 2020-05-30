@@ -29,3 +29,8 @@ Add the following in your python script to catch a Ctrl-C signal and allow it to
     `import signal`
     `signal.signal(signal.SIGINT, signal_handler)`
     `#... call your code here`
+
+
+## Versioning in setup.py
+
+https://packaging.python.org/guides/single-sourcing-package-version/
