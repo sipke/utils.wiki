@@ -39,3 +39,6 @@ Pinging a loopbacked set of NICs
 You need to test the ethernet hardware without a switch. Loop two nics and use ping6
 ping6 -f -q -c 500 -w 2 -L -r ff02::1%eth1
 Adjust count and wait parameters as needed.
+
+## Scanning for IPs
+nmap -sP 192.168.12.*
